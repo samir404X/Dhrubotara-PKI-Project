@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "verification": {
+    "checked_utc": "2026-12-20T03:28:30.930082+00:00",
+    "sha256": "4f7e7e1352973f19b188187a32eeda45fae6c618494c0b5f84e53073f4d7acc9",
+    "accepted": true,
+    "reason": "valid_under_current_lab_policy",
+    "checks": {
+      "signer_policy": "ok",
+      "integrity": true,
+      "cms_signature": true,
+      "pyhanko_bottom_line": true,
+      "coverage": "ENTIRE_FILE"
+    },
+    "signer": "CN=Dhrubotara Report Signer,OU=Document Signing,O=Dhrubotara Diagnostics Ltd.,C=BD",
+    "serial": "1e75f438d9a92d5520f1b9aa0dd729cdfb4ebf51"
+  },
+  "operation": "verify",
+  "input_sha256": "4f7e7e1352973f19b188187a32eeda45fae6c618494c0b5f84e53073f4d7acc9",
+  "recorded_utc": "2026-12-20T03:28:30.965337+00:00",
+  "evidence_folder": "evidence\\manual-demo\\E-18-dashboard-input-tests\\stage4-pdf\\20261220T032830Z-verify-8eb7ae2a17"
+}
