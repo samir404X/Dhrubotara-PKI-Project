@@ -1,0 +1,7 @@
+E-08.2: WEAK CIPHER REJECTION TEST
+Target: 127.0.0.1:8443
+Protocol: TLS 1.2
+Client offered cipher: AES128-SHA
+RESULT: PASS
+WEAK CIPHER REJECTED
+SSL error: [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1006)

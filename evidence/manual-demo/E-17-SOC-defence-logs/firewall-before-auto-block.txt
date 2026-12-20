@@ -1,0 +1,8 @@
+Status: active
+
+     To                         Action      From
+     --                         ------      ----
+[ 1] 192.168.56.10 8081/tcp on enp0s8 ALLOW IN    192.168.56.20             
+[ 2] 22/tcp on enp0s3           ALLOW IN    10.0.2.2                  
+[ 3] 22/tcp on enp0s8           ALLOW IN    192.168.56.1              
+

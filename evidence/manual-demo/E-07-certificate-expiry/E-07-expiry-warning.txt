@@ -1,0 +1,9 @@
+E-07: CERTIFICATE EXPIRY WARNING
+Result: PASS
+Certificate: expiry-warning-demo.pem
+Days Remaining: 19
+Expiry Warning: True
+Expired: False
+Revoked: False
+Not After: 2027-01-08T00:28:48+00:00
+Serial: 788e2188ac5a0f1af8186dab84c16726f8a019ad

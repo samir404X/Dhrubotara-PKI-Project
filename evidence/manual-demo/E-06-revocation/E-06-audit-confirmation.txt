@@ -1,0 +1,9 @@
+E-06: REVOKED BRANCH CERTIFICATE REJECTION
+Result: PASS
+Branch: Jatrabari
+HTTP Response: 403 FORBIDDEN
+Event: upload_rejected
+Reason: certificate_revoked
+Serial: 34074478e7e75b5d43abd7abbcb58932f3a8c150
+Timestamp UTC: 2026-12-19T18:43:07.163279+00:00
+Matching rejection records: 4

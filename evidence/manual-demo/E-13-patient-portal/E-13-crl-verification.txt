@@ -1,0 +1,9 @@
+E-13: PUBLISHED CRL VERIFICATION
+Result: PASS
+Issuer: CN=Dhrubotara Issuing CA,OU=Issuing Certificate Authority,O=Dhrubotara Diagnostics Ltd.,C=BD
+Last update: 2026-12-19 08:03:55+00:00
+Next update: 2026-12-20 08:04:55+00:00
+Revoked certificate count: 2
+Revoked serial numbers:
+34074478e7e75b5d43abd7abbcb58932f3a8c150
+4c17084a17900ceb32d4bc5b6529f703ef191418

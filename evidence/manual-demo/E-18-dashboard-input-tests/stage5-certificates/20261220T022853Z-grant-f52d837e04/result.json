@@ -1,0 +1,9 @@
+{
+  "ok": false,
+  "name": "dashboard-demo-01",
+  "reason": "known_number_callback_required",
+  "simulated_approval": true,
+  "operation": "grant",
+  "recorded_utc": "2026-12-20T02:28:53.707249+00:00",
+  "evidence_folder": "evidence\\manual-demo\\E-18-dashboard-input-tests\\stage5-certificates\\20261220T022853Z-grant-f52d837e04"
+}

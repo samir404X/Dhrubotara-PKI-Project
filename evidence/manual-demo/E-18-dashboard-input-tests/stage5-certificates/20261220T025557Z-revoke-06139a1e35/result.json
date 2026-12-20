@@ -1,0 +1,33 @@
+{
+  "ok": true,
+  "name": "dashboard-demo-01",
+  "terminal_authorized": true,
+  "revocation_reason": "superseded",
+  "returned_serial": "30172a7f9f41d7fefe6e5414e8913f3d70797ab2",
+  "verification": {
+    "accepted": false,
+    "reason": "certificate_revoked",
+    "usage": "client",
+    "serial_hex": "30172a7f9f41d7fefe6e5414e8913f3d70797ab2",
+    "subject": "CN=dashboard-demo-01.dhrubotara.test,OU=Dashboard Demo,O=Dhrubotara Diagnostics Ltd.,C=BD",
+    "issuer": "CN=Dhrubotara Issuing CA,OU=Issuing Certificate Authority,O=Dhrubotara Diagnostics Ltd.,C=BD",
+    "not_before": "2026-12-20T02:47:08+00:00",
+    "not_after": "2027-01-19T02:52:08+00:00",
+    "days_remaining": 29,
+    "expired": false,
+    "not_yet_valid": false,
+    "expiry_warning": true,
+    "revoked": true
+  },
+  "crl": {
+    "signature_valid": true,
+    "issuer_matches": true,
+    "serial_present": true,
+    "reason": "superseded",
+    "fresh": true
+  },
+  "operation": "revoke",
+  "recorded_utc": "2026-12-20T02:55:57.167097+00:00",
+  "evidence_folder": "evidence\\manual-demo\\E-18-dashboard-input-tests\\stage5-certificates\\20261220T025557Z-revoke-06139a1e35",
+  "certificate_pem_sha256": "6a05b63514e030a05a2a7708522a630c9606a7e602f9f26de315f3a248969bb5"
+}

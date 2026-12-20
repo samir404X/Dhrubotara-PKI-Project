@@ -1,0 +1,27 @@
+DHRUBOTARA PKI - CA PUBLIC CERTIFICATE EVIDENCE
+
+=======================================================
+ROOT CA
+=======================================================
+Subject: CN=Dhrubotara Offline Root CA,OU=Root Certificate Authority,O=Dhrubotara Diagnostics Ltd.,C=BD
+Issuer: CN=Dhrubotara Offline Root CA,OU=Root Certificate Authority,O=Dhrubotara Diagnostics Ltd.,C=BD
+Serial: 3427b090e00e7acc7e81d915559f58ad611b7205
+Valid from: 2026-12-18 23:53:32+00:00
+Valid until: 2036-12-15 23:58:32+00:00
+Public key type: RSAPublicKey
+Public key size: 4096 bits
+Signature hash: sha256
+SHA256 fingerprint: 87bf76813b286207360db0d574d4a2aab8a0a929269f9a5fd8f60bddcc27d7fd
+
+=======================================================
+ISSUING CA
+=======================================================
+Subject: CN=Dhrubotara Issuing CA,OU=Issuing Certificate Authority,O=Dhrubotara Diagnostics Ltd.,C=BD
+Issuer: CN=Dhrubotara Offline Root CA,OU=Root Certificate Authority,O=Dhrubotara Diagnostics Ltd.,C=BD
+Serial: 7e41af2377fb44c535e222b3b6087e9cb96180bc
+Valid from: 2026-12-18 23:53:32+00:00
+Valid until: 2031-12-17 23:58:32+00:00
+Public key type: RSAPublicKey
+Public key size: 3072 bits
+Signature hash: sha256
+SHA256 fingerprint: 03f791982ea86ae189ff493b5841074c1b00b59ca64edc856df292aea5546c7a

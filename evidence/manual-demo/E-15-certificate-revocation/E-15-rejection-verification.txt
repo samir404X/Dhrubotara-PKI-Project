@@ -1,0 +1,17 @@
+E-15: REVOKED CERTIFICATE REJECTION TEST
+Certificate: e14-manual-grant-demo
+Serial: 45312be9f78f00fddf056ca391580c13791bedd3
+Validation result: False
+Validation reason: certificate_revoked
+CRL reason: superseded
+
+VERIFICATION RESULTS:
+Application rejects certificate: PASS
+Revocation database confirms revoked: PASS
+CRL contains certificate serial: PASS
+CRL reason is superseded: PASS
+CRL issuer matches Issuing CA: PASS
+CRL signature valid: PASS
+CRL currently valid: PASS
+
+OVERALL: PASS

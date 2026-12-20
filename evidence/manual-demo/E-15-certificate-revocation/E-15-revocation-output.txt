@@ -1,0 +1,11 @@
+﻿E-15: CERTIFICATE REVOCATION
+Command: python -m pki.cli revoke e14-manual-grant-demo --reason superseded
+
+Result: SUCCESS
+Certificate: e14-manual-grant-demo
+Serial: 45312be9f78f00fddf056ca391580c13791bedd3
+Reason: superseded
+CRL: runtime/crl.pem
+CRL Status: UPDATED
+
+OVERALL: PASS

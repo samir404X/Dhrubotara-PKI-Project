@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "verification": {
+    "checked_utc": "2026-12-20T02:09:19.800004+00:00",
+    "sha256": "12c0cf64b525ad6ab4ff7bc8b56044f9ab84c98d4c0bb6b4195cd32d03c1e193",
+    "accepted": false,
+    "reason": "document_integrity_failed",
+    "checks": {
+      "signer_policy": "ok",
+      "integrity": false,
+      "cms_signature": true,
+      "pyhanko_bottom_line": false,
+      "coverage": "ENTIRE_FILE"
+    },
+    "signer": "CN=Dhrubotara Report Signer,OU=Document Signing,O=Dhrubotara Diagnostics Ltd.,C=BD",
+    "serial": "1e75f438d9a92d5520f1b9aa0dd729cdfb4ebf51"
+  },
+  "original_text": "Demonstration data only",
+  "replacement_text": "Altered result data!!!!",
+  "operation": "tamper",
+  "input_sha256": "76b486d7f8e176e588f66100a675a4e1dd3edde4659e8aaebe49540d99162041",
+  "recorded_utc": "2026-12-20T02:09:19.828149+00:00",
+  "evidence_folder": "evidence\\manual-demo\\E-18-dashboard-input-tests\\stage4-pdf\\20261220T020919Z-tamper-ab9dea477c",
+  "output_sha256": "12c0cf64b525ad6ab4ff7bc8b56044f9ab84c98d4c0bb6b4195cd32d03c1e193",
+  "output_file": "tampered-report.pdf"
+}

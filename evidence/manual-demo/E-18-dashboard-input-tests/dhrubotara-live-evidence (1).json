@@ -1,0 +1,444 @@
+{
+  "dashboard_utc": "2026-12-20T01:13:46.404175+00:00",
+  "soc": {
+    "captured_utc": "2026-12-20T01:13:41.481331+00:00",
+    "firewall": {
+      "ok": true,
+      "text": "Status: active\n\n     To                         Action      From\n     --                         ------      ----\n[ 1] 192.168.56.10 8081/tcp on enp0s8 DENY IN     192.168.56.20              (log)\n[ 2] 22/tcp on enp0s3           ALLOW IN    10.0.2.2                  \n[ 3] 22/tcp on enp0s8           ALLOW IN    192.168.56.1",
+      "error": ""
+    },
+    "ids": {
+      "ok": true,
+      "text": "active",
+      "error": ""
+    },
+    "interfaces": {
+      "ok": true,
+      "text": "lo               UNKNOWN        127.0.0.1/8 ::1/128 \nenp0s3           DOWN           fe80::a00:27ff:fe42:e517/64 \nenp0s8           UP             192.168.56.10/24 fe80::a00:27ff:fec9:12f2/64",
+      "error": ""
+    },
+    "routes": {
+      "ok": true,
+      "text": "192.168.56.0/24 dev enp0s8 proto kernel scope link src 192.168.56.10",
+      "error": ""
+    },
+    "test_policy": "blocked",
+    "alerts": [
+      {
+        "timestamp": "2026-12-20T00:25:43.541547+0000",
+        "src": "192.168.56.20",
+        "dst": "192.168.56.10",
+        "port": 8081,
+        "signature": "DHRUBOTARA LAB HTTP SECURITY TEST",
+        "sid": 1000002,
+        "action": "allowed"
+      },
+      {
+        "timestamp": "2026-12-20T00:44:37.376526+0000",
+        "src": "192.168.56.20",
+        "dst": "192.168.56.10",
+        "port": 8081,
+        "signature": "DHRUBOTARA LAB HTTP SECURITY TEST",
+        "sid": 1000002,
+        "action": "allowed"
+      }
+    ],
+    "alert_source_ok": true,
+    "blocked_packets": [
+      "2026-12-20T00:48:46+00:00 dhrubotara-server kernel: [UFW BLOCK] IN=enp0s8 OUT= MAC=08:00:27:c9:12:f2:08:00:27:29:de:d9:08:00 SRC=192.168.56.20 DST=192.168.56.10 LEN=60 TOS=0x00 PREC=0x00 TTL=64 ID=39963 DF PROTO=TCP SPT=41768 DPT=8081 WINDOW=64240 RES=0x00 SYN URGP=0 ",
+      "2026-12-20T00:48:47+00:00 dhrubotara-server kernel: [UFW BLOCK] IN=enp0s8 OUT= MAC=08:00:27:c9:12:f2:08:00:27:29:de:d9:08:00 SRC=192.168.56.20 DST=192.168.56.10 LEN=60 TOS=0x00 PREC=0x00 TTL=64 ID=39964 DF PROTO=TCP SPT=41768 DPT=8081 WINDOW=64240 RES=0x00 SYN URGP=0 ",
+      "2026-12-20T00:48:48+00:00 dhrubotara-server kernel: [UFW BLOCK] IN=enp0s8 OUT= MAC=08:00:27:c9:12:f2:08:00:27:29:de:d9:08:00 SRC=192.168.56.20 DST=192.168.56.10 LEN=60 TOS=0x00 PREC=0x00 TTL=64 ID=39965 DF PROTO=TCP SPT=41768 DPT=8081 WINDOW=64240 RES=0x00 SYN URGP=0 ",
+      "2026-12-20T00:48:49+00:00 dhrubotara-server kernel: [UFW BLOCK] IN=enp0s8 OUT= MAC=08:00:27:c9:12:f2:08:00:27:29:de:d9:08:00 SRC=192.168.56.20 DST=192.168.56.10 LEN=60 TOS=0x00 PREC=0x00 TTL=64 ID=39966 DF PROTO=TCP SPT=41768 DPT=8081 WINDOW=64240 RES=0x00 SYN URGP=0 ",
+      "2026-12-20T00:48:50+00:00 dhrubotara-server kernel: [UFW BLOCK] IN=enp0s8 OUT= MAC=08:00:27:c9:12:f2:08:00:27:29:de:d9:08:00 SRC=192.168.56.20 DST=192.168.56.10 LEN=60 TOS=0x00 PREC=0x00 TTL=64 ID=39967 DF PROTO=TCP SPT=41768 DPT=8081 WINDOW=64240 RES=0x00 SYN URGP=0 ",
+      "2026-12-20T00:48:53+00:00 dhrubotara-server kernel: [UFW BLOCK] IN=enp0s8 OUT= MAC=08:00:27:c9:12:f2:08:00:27:29:de:d9:08:00 SRC=192.168.56.20 DST=192.168.56.10 LEN=60 TOS=0x00 PREC=0x00 TTL=64 ID=11917 DF PROTO=TCP SPT=40266 DPT=8081 WINDOW=64240 RES=0x00 SYN URGP=0 ",
+      "2026-12-20T00:48:54+00:00 dhrubotara-server kernel: [UFW BLOCK] IN=enp0s8 OUT= MAC=08:00:27:c9:12:f2:08:00:27:29:de:d9:08:00 SRC=192.168.56.20 DST=192.168.56.10 LEN=60 TOS=0x00 PREC=0x00 TTL=64 ID=11918 DF PROTO=TCP SPT=40266 DPT=8081 WINDOW=64240 RES=0x00 SYN URGP=0 ",
+      "2026-12-20T00:48:55+00:00 dhrubotara-server kernel: [UFW BLOCK] IN=enp0s8 OUT= MAC=08:00:27:c9:12:f2:08:00:27:29:de:d9:08:00 SRC=192.168.56.20 DST=192.168.56.10 LEN=60 TOS=0x00 PREC=0x00 TTL=64 ID=11919 DF PROTO=TCP SPT=40266 DPT=8081 WINDOW=64240 RES=0x00 SYN URGP=0 ",
+      "2026-12-20T00:48:56+00:00 dhrubotara-server kernel: [UFW BLOCK] IN=enp0s8 OUT= MAC=08:00:27:c9:12:f2:08:00:27:29:de:d9:08:00 SRC=192.168.56.20 DST=192.168.56.10 LEN=60 TOS=0x00 PREC=0x00 TTL=64 ID=11920 DF PROTO=TCP SPT=40266 DPT=8081 WINDOW=64240 RES=0x00 SYN URGP=0 ",
+      "2026-12-20T00:48:57+00:00 dhrubotara-server kernel: [UFW BLOCK] IN=enp0s8 OUT= MAC=08:00:27:c9:12:f2:08:00:27:29:de:d9:08:00 SRC=192.168.56.20 DST=192.168.56.10 LEN=60 TOS=0x00 PREC=0x00 TTL=64 ID=11921 DF PROTO=TCP SPT=40266 DPT=8081 WINDOW=64240 RES=0x00 SYN URGP=0 "
+    ],
+    "block_source_ok": true,
+    "prevention": {
+      "ok": true,
+      "text": "[2026-12-19T06:51:47.666902+00:00] DHRUBOTARA AUTOMATIC PREVENTION ENGINE\n[2026-12-19T06:51:47.666980+00:00] Management IP and SSH access protected\n[2026-12-19T06:51:47.666991+00:00] READY: Monitoring new lab events\n[2026-12-19T06:53:19.081907+00:00] DETECTED: DHRUBOTARA LAB HTTP SECURITY TEST\n[2026-12-19T06:53:19.082039+00:00] SOURCE: 192.168.56.20\n[2026-12-19T06:53:19.316996+00:00] Rule deleted\n[2026-12-19T06:53:19.571952+00:00] Rule inserted\n[2026-12-19T06:53:19.654249+00:00] BLOCK RULE VERIFIED: 192.168.56.20\n[2026-12-19T06:53:19.654345+00:00] Protected destination: 192.168.56.10:8081\n[2026-12-19T06:53:19.654359+00:00] Firewall response completed\n[2026-12-19T06:53:19.654377+00:00] One-shot monitoring session finished\n[2026-12-19T09:30:07.443260+00:00] DHRUBOTARA AUTOMATIC PREVENTION ENGINE\n[2026-12-19T09:30:07.443632+00:00] Management IP and SSH access protected\n[2026-12-19T09:30:07.443644+00:00] READY: Monitoring new lab events\n[2026-12-19T09:31:21.634434+00:00] DETECTED: DHRUBOTARA LAB HTTP SECURITY TEST\n[2026-12-19T09:31:21.634555+00:00] SOURCE: 192.168.56.20\n[2026-12-19T09:31:21.905065+00:00] Rule deleted\n[2026-12-19T09:31:22.151860+00:00] Rule inserted\n[2026-12-19T09:31:22.246881+00:00] BLOCK RULE VERIFIED: 192.168.56.20\n[2026-12-19T09:31:22.247003+00:00] Protected destination: 192.168.56.10:8081\n[2026-12-19T09:31:22.247020+00:00] Firewall response completed\n[2026-12-19T09:31:22.247044+00:00] One-shot monitoring session finished",
+      "error": ""
+    },
+    "age_seconds": 4.9,
+    "fresh": true
+  },
+  "certificates": [
+    {
+      "certificate": "root-ca.pem",
+      "usage": "root",
+      "status": "Valid (local checks)",
+      "category": "valid",
+      "reason": "CA signature, constraints and validity checked",
+      "chain_ok": true,
+      "days": 3648,
+      "expiry": "2036-12-15T23:58:32+00:00",
+      "not_before": "2026-12-18T23:53:32+00:00",
+      "subject": "CN=Dhrubotara Offline Root CA,OU=Root Certificate Authority,O=Dhrubotara Diagnostics Ltd.,C=BD",
+      "issuer": "CN=Dhrubotara Offline Root CA,OU=Root Certificate Authority,O=Dhrubotara Diagnostics Ltd.,C=BD",
+      "serial": "3427b090e00e7acc7e81d915559f58ad611b7205",
+      "fingerprint": "87bf76813b286207360db0d574d4a2aab8a0a929269f9a5fd8f60bddcc27d7fd",
+      "algorithm": "1.2.840.113549.1.1.11",
+      "key_bits": 4096,
+      "warning": false
+    },
+    {
+      "certificate": "issuing-ca.pem",
+      "usage": "issuing",
+      "status": "Valid (local checks)",
+      "category": "valid",
+      "reason": "CA signature, constraints and validity checked",
+      "chain_ok": true,
+      "days": 1823,
+      "expiry": "2031-12-17T23:58:32+00:00",
+      "not_before": "2026-12-18T23:53:32+00:00",
+      "subject": "CN=Dhrubotara Issuing CA,OU=Issuing Certificate Authority,O=Dhrubotara Diagnostics Ltd.,C=BD",
+      "issuer": "CN=Dhrubotara Offline Root CA,OU=Root Certificate Authority,O=Dhrubotara Diagnostics Ltd.,C=BD",
+      "serial": "7e41af2377fb44c535e222b3b6087e9cb96180bc",
+      "fingerprint": "03f791982ea86ae189ff493b5841074c1b00b59ca64edc856df292aea5546c7a",
+      "algorithm": "1.2.840.113549.1.1.11",
+      "key_bits": 3072,
+      "warning": false
+    },
+    {
+      "certificate": "branch-banasree.pem",
+      "usage": "client",
+      "status": "Valid (local checks)",
+      "category": "valid",
+      "reason": "ok",
+      "chain_ok": true,
+      "days": 88,
+      "expiry": "2027-03-18T23:58:33+00:00",
+      "not_before": "2026-12-18T23:53:33+00:00",
+      "subject": "CN=branch-banasree.dhrubotara.test,OU=Branch Device,O=Dhrubotara Diagnostics Ltd.,C=BD",
+      "issuer": "CN=Dhrubotara Issuing CA,OU=Issuing Certificate Authority,O=Dhrubotara Diagnostics Ltd.,C=BD",
+      "serial": "442389af72adbb144b64453100f2a5fa262aa9a6",
+      "fingerprint": "e9217b6789e90c162188dbd184a5bdcd767656b55c78dd80c69a30421bd3487b",
+      "algorithm": "1.2.840.113549.1.1.11",
+      "key_bits": 2048,
+      "warning": false
+    },
+    {
+      "certificate": "branch-dhanmondi.pem",
+      "usage": "client",
+      "status": "Valid (local checks)",
+      "category": "valid",
+      "reason": "ok",
+      "chain_ok": true,
+      "days": 88,
+      "expiry": "2027-03-18T23:58:33+00:00",
+      "not_before": "2026-12-18T23:53:33+00:00",
+      "subject": "CN=branch-dhanmondi.dhrubotara.test,OU=Branch Device,O=Dhrubotara Diagnostics Ltd.,C=BD",
+      "issuer": "CN=Dhrubotara Issuing CA,OU=Issuing Certificate Authority,O=Dhrubotara Diagnostics Ltd.,C=BD",
+      "serial": "34ed251e4fb1c28144c226c6af10d4fe6caf1ab",
+      "fingerprint": "e4d0b30bf440e93c4b939117b48bbd66dd774af5ade80d520f83f75ac0358cbf",
+      "algorithm": "1.2.840.113549.1.1.11",
+      "key_bits": 2048,
+      "warning": false
+    },
+    {
+      "certificate": "branch-jatrabari.pem",
+      "usage": "client",
+      "status": "Revoked",
+      "category": "revoked",
+      "reason": "certificate_revoked",
+      "chain_ok": true,
+      "days": 88,
+      "expiry": "2027-03-18T23:58:33+00:00",
+      "not_before": "2026-12-18T23:53:33+00:00",
+      "subject": "CN=branch-jatrabari.dhrubotara.test,OU=Branch Device,O=Dhrubotara Diagnostics Ltd.,C=BD",
+      "issuer": "CN=Dhrubotara Issuing CA,OU=Issuing Certificate Authority,O=Dhrubotara Diagnostics Ltd.,C=BD",
+      "serial": "34074478e7e75b5d43abd7abbcb58932f3a8c150",
+      "fingerprint": "c1fd1e7483bef01b5757b6cddf18ce5a4a210ab6fbe8fb6687144dcf190d469f",
+      "algorithm": "1.2.840.113549.1.1.11",
+      "key_bits": 2048,
+      "warning": false
+    },
+    {
+      "certificate": "branch-mohammadpur.pem",
+      "usage": "client",
+      "status": "Valid (local checks)",
+      "category": "valid",
+      "reason": "ok",
+      "chain_ok": true,
+      "days": 88,
+      "expiry": "2027-03-18T23:58:33+00:00",
+      "not_before": "2026-12-18T23:53:33+00:00",
+      "subject": "CN=branch-mohammadpur.dhrubotara.test,OU=Branch Device,O=Dhrubotara Diagnostics Ltd.,C=BD",
+      "issuer": "CN=Dhrubotara Issuing CA,OU=Issuing Certificate Authority,O=Dhrubotara Diagnostics Ltd.,C=BD",
+      "serial": "2eea6d73d31e4b7113e71ef572844dd4920d1022",
+      "fingerprint": "c0f8c4f60d573fc939501561316bcaabdb052e34dc2ce9323d54fc9044e395c9",
+      "algorithm": "1.2.840.113549.1.1.11",
+      "key_bits": 2048,
+      "warning": false
+    },
+    {
+      "certificate": "document-signer-test-20261219080037026845.pem",
+      "usage": "document",
+      "status": "Revoked",
+      "category": "revoked",
+      "reason": "certificate_revoked",
+      "chain_ok": true,
+      "days": 364,
+      "expiry": "2027-12-19T08:00:37+00:00",
+      "not_before": "2026-12-19T07:55:37+00:00",
+      "subject": "CN=document-signer-test-20261219080037026845.dhrubotara.test,OU=Document Signing,O=Dhrubotara Diagnostics Ltd.,C=BD",
+      "issuer": "CN=Dhrubotara Issuing CA,OU=Issuing Certificate Authority,O=Dhrubotara Diagnostics Ltd.,C=BD",
+      "serial": "4c17084a17900ceb32d4bc5b6529f703ef191418",
+      "fingerprint": "05d951dec337ad70f742ff954370be9907d1f9bed332f348b488a2b6b84cfc16",
+      "algorithm": "1.2.840.113549.1.1.11",
+      "key_bits": 3072,
+      "warning": false
+    },
+    {
+      "certificate": "document-signer.pem",
+      "usage": "document",
+      "status": "Valid (local checks)",
+      "category": "valid",
+      "reason": "ok",
+      "chain_ok": true,
+      "days": 363,
+      "expiry": "2027-12-18T23:58:34+00:00",
+      "not_before": "2026-12-18T23:53:34+00:00",
+      "subject": "CN=Dhrubotara Report Signer,OU=Document Signing,O=Dhrubotara Diagnostics Ltd.,C=BD",
+      "issuer": "CN=Dhrubotara Issuing CA,OU=Issuing Certificate Authority,O=Dhrubotara Diagnostics Ltd.,C=BD",
+      "serial": "1e75f438d9a92d5520f1b9aa0dd729cdfb4ebf51",
+      "fingerprint": "eb809124893d08c9aa0689653f1ba788ff06da5a609029570d5d763118e40add",
+      "algorithm": "1.2.840.113549.1.1.11",
+      "key_bits": 3072,
+      "warning": false
+    },
+    {
+      "certificate": "e14-manual-grant-demo.pem",
+      "usage": "client",
+      "status": "Revoked",
+      "category": "revoked",
+      "reason": "certificate_revoked",
+      "chain_ok": true,
+      "days": 29,
+      "expiry": "2027-01-18T23:31:51+00:00",
+      "not_before": "2026-12-19T23:26:51+00:00",
+      "subject": "CN=e14-manual-grant-demo.dhrubotara.test,OU=Manual Grant Demo,O=Dhrubotara Diagnostics Ltd.,C=BD",
+      "issuer": "CN=Dhrubotara Issuing CA,OU=Issuing Certificate Authority,O=Dhrubotara Diagnostics Ltd.,C=BD",
+      "serial": "45312be9f78f00fddf056ca391580c13791bedd3",
+      "fingerprint": "42da439c8a9df4d3cf6af33495dac7bec29ed8ddb2e7bfa8b344a25557b532ce",
+      "algorithm": "1.2.840.113549.1.1.11",
+      "key_bits": 2048,
+      "warning": true
+    },
+    {
+      "certificate": "e16-expired-demo.pem",
+      "usage": "client",
+      "status": "Expired",
+      "category": "expired",
+      "reason": "certificate_expired",
+      "chain_ok": true,
+      "days": -11,
+      "expiry": "2026-12-10T00:04:15+00:00",
+      "not_before": "2026-11-10T00:04:15+00:00",
+      "subject": "CN=e16-expired-demo.dhrubotara.test,OU=Expiry Test,O=Dhrubotara Diagnostics Ltd.,C=BD",
+      "issuer": "CN=Dhrubotara Issuing CA,OU=Issuing Certificate Authority,O=Dhrubotara Diagnostics Ltd.,C=BD",
+      "serial": "1b39d50ecde003779b7def366b8b0baa2e24f1a4",
+      "fingerprint": "636aa20fbc1323961bfebd185674aae8db515f8dfe589d5abf5cd0b02950cdd9",
+      "algorithm": "1.2.840.113549.1.1.11",
+      "key_bits": 2048,
+      "warning": false
+    },
+    {
+      "certificate": "expiry-warning-demo.pem",
+      "usage": "client",
+      "status": "Expiring soon",
+      "category": "expiring",
+      "reason": "ok",
+      "chain_ok": true,
+      "days": 18,
+      "expiry": "2027-01-08T00:28:48+00:00",
+      "not_before": "2026-12-19T00:23:48+00:00",
+      "subject": "CN=expiry-warning-demo.dhrubotara.test,OU=Expiry Warning Test,O=Dhrubotara Diagnostics Ltd.,C=BD",
+      "issuer": "CN=Dhrubotara Issuing CA,OU=Issuing Certificate Authority,O=Dhrubotara Diagnostics Ltd.,C=BD",
+      "serial": "788e2188ac5a0f1af8186dab84c16726f8a019ad",
+      "fingerprint": "7f5bbdeab511ae4c86fa391efa098d4d83efc366352d61d6e3dac97f17d6d403",
+      "algorithm": "1.2.840.113549.1.1.11",
+      "key_bits": 2048,
+      "warning": true
+    },
+    {
+      "certificate": "portal.pem",
+      "usage": "server",
+      "status": "Valid (local checks)",
+      "category": "valid",
+      "reason": "ok",
+      "chain_ok": true,
+      "days": 88,
+      "expiry": "2027-03-18T23:58:33+00:00",
+      "not_before": "2026-12-18T23:53:33+00:00",
+      "subject": "CN=portal.dhrubotara.test,OU=Server Authentication,O=Dhrubotara Diagnostics Ltd.,C=BD",
+      "issuer": "CN=Dhrubotara Issuing CA,OU=Issuing Certificate Authority,O=Dhrubotara Diagnostics Ltd.,C=BD",
+      "serial": "24adbdc2985bf4490b67aa419ef253e078b15441",
+      "fingerprint": "a28d97cd25ccf5782390e947c4ba8c91daa123ce26662edb4c2df14df231d4c1",
+      "algorithm": "1.2.840.113549.1.1.11",
+      "key_bits": 2048,
+      "warning": false
+    }
+  ],
+  "pki_errors": [],
+  "audit": [
+    {
+      "timestamp_utc": "2026-12-19T00:03:48.071573+00:00",
+      "event": "upload_rejected",
+      "reason": "missing_client_certificate",
+      "branch": null,
+      "serial": null
+    },
+    {
+      "timestamp_utc": "2026-12-19T00:08:32.761084+00:00",
+      "event": "upload_accepted",
+      "reason": null,
+      "branch": "mohammadpur",
+      "serial": "2eea6d73d31e4b7113e71ef572844dd4920d1022"
+    },
+    {
+      "timestamp_utc": "2026-12-19T00:09:50.839110+00:00",
+      "event": "upload_accepted",
+      "reason": null,
+      "branch": "banasree",
+      "serial": "442389af72adbb144b64453100f2a5fa262aa9a6"
+    },
+    {
+      "timestamp_utc": "2026-12-19T00:10:05.573927+00:00",
+      "event": "upload_accepted",
+      "reason": null,
+      "branch": "jatrabari",
+      "serial": "34074478e7e75b5d43abd7abbcb58932f3a8c150"
+    },
+    {
+      "timestamp_utc": "2026-12-19T00:10:20.213414+00:00",
+      "event": "upload_accepted",
+      "reason": null,
+      "branch": "dhanmondi",
+      "serial": "34ed251e4fb1c28144c226c6af10d4fe6caf1ab"
+    },
+    {
+      "timestamp_utc": "2026-12-19T00:10:45.031114+00:00",
+      "event": "upload_rejected",
+      "reason": "missing_client_certificate",
+      "branch": null,
+      "serial": null
+    },
+    {
+      "timestamp_utc": "2026-12-19T00:10:45.054262+00:00",
+      "event": "upload_accepted",
+      "reason": null,
+      "branch": "mohammadpur",
+      "serial": "2eea6d73d31e4b7113e71ef572844dd4920d1022"
+    },
+    {
+      "timestamp_utc": "2026-12-19T00:10:45.096354+00:00",
+      "event": "upload_rejected",
+      "reason": "wrong_extended_key_usage",
+      "branch": null,
+      "serial": "1e75f438d9a92d5520f1b9aa0dd729cdfb4ebf51"
+    },
+    {
+      "timestamp_utc": "2026-12-19T00:10:45.118871+00:00",
+      "event": "upload_rejected",
+      "reason": "sensitive_identifier_not_allowed_in_demo",
+      "branch": "banasree",
+      "serial": null
+    },
+    {
+      "timestamp_utc": "2026-12-19T00:10:45.126419+00:00",
+      "event": "issuance_request_blocked",
+      "reason": "dual_approval_required",
+      "branch": null,
+      "serial": null
+    },
+    {
+      "timestamp_utc": "2026-12-19T00:10:45.133433+00:00",
+      "event": "issuance_request_approved",
+      "reason": null,
+      "branch": null,
+      "serial": null
+    },
+    {
+      "timestamp_utc": "2026-12-19T00:10:45.171584+00:00",
+      "event": "upload_rejected",
+      "reason": "certificate_revoked",
+      "branch": null,
+      "serial": "442389af72adbb144b64453100f2a5fa262aa9a6"
+    },
+    {
+      "timestamp_utc": "2026-12-19T00:10:45.311318+00:00",
+      "event": "upload_rejected",
+      "reason": "issuer_chain_mismatch",
+      "branch": null,
+      "serial": "511780eb525c96ce29dd06e4262120df362a8ca3"
+    },
+    {
+      "timestamp_utc": "2026-12-19T00:16:20.978703+00:00",
+      "event": "upload_rejected",
+      "reason": "certificate_revoked",
+      "branch": null,
+      "serial": "34074478e7e75b5d43abd7abbcb58932f3a8c150"
+    },
+    {
+      "timestamp_utc": "2026-12-19T16:25:59.689312+00:00",
+      "event": "upload_accepted",
+      "reason": null,
+      "branch": "mohammadpur",
+      "serial": "2eea6d73d31e4b7113e71ef572844dd4920d1022"
+    },
+    {
+      "timestamp_utc": "2026-12-19T18:39:13.203569+00:00",
+      "event": "upload_rejected",
+      "reason": "certificate_revoked",
+      "branch": null,
+      "serial": "34074478e7e75b5d43abd7abbcb58932f3a8c150"
+    },
+    {
+      "timestamp_utc": "2026-12-19T18:42:49.581460+00:00",
+      "event": "upload_rejected",
+      "reason": "certificate_revoked",
+      "branch": null,
+      "serial": "34074478e7e75b5d43abd7abbcb58932f3a8c150"
+    },
+    {
+      "timestamp_utc": "2026-12-19T18:43:07.163279+00:00",
+      "event": "upload_rejected",
+      "reason": "certificate_revoked",
+      "branch": null,
+      "serial": "34074478e7e75b5d43abd7abbcb58932f3a8c150"
+    },
+    {
+      "timestamp_utc": "2026-12-19T22:16:19.434779+00:00",
+      "event": "issuance_request_blocked",
+      "reason": "dual_approval_required",
+      "branch": null,
+      "serial": null
+    },
+    {
+      "timestamp_utc": "2026-12-19T22:16:21.458958+00:00",
+      "event": "issuance_request_blocked",
+      "reason": "known_number_callback_required",
+      "branch": null,
+      "serial": null
+    }
+  ],
+  "audit_error": null,
+  "pdf_artifacts": [
+    {
+      "file": "sample-report.pdf",
+      "present": true
+    },
+    {
+      "file": "sample-report.signed.pdf",
+      "present": true
+    },
+    {
+      "file": "sample-report.tampered.pdf",
+      "present": true
+    }
+  ]
+}

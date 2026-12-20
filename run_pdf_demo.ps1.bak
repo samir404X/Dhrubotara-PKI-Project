@@ -1,0 +1,9 @@
+$ErrorActionPreference = 'Stop'
+$python = '.\.venv\Scripts\python.exe'
+& $python -m pdf_signing.create_sample
+& $python -m pdf_signing.sign_report
+& $python -m pdf_signing.verify_report
+& $python -m pdf_signing.tamper_report
+& $python -m pdf_signing.verify_report runtime\sample-report.tampered.pdf
+if ($LASTEXITCODE -eq 0) { throw 'Tampered PDF unexpectedly verified.' }
+Write-Host 'PDF demo complete: genuine PDF verified; tampered PDF rejected.'

@@ -1,0 +1,50 @@
+﻿================================================
+DHRUBOTARA DIAGNOSTICS
+E-17: AUTOMATIC DEFENCE AND FIREWALL BLOCKING
+================================================
+
+TEST ENVIRONMENT
+-----------------------------------------------
+Server IP: 192.168.56.10
+Attacker IP: 192.168.56.20
+Interface: enp0s8
+Protected Port: TCP 8081
+IDS: Suricata
+Firewall: UFW
+
+TEST RESULTS
+-----------------------------------------------
+Prevention engine execution: PASS
+Normal HTTP request before blocking: HTTP 200
+Synthetic security marker detection: PASS
+Attacker IP identification: PASS
+Automatic ALLOW rule removal: PASS
+Automatic DENY rule insertion: PASS
+Firewall rule verification: PASS
+Normal request after blocking: TIMED OUT
+Synthetic request after blocking: TIMED OUT
+Kernel firewall block events: 10
+Management SSH connection: WORKING
+Evidence transfer: PASS
+
+RESPONSE PERFORMANCE
+-----------------------------------------------
+Detection: 2026-12-20T00:44:37.569152+00:00
+Block verified: 2026-12-20T00:44:38.809699+00:00
+Response time: 1.240547 seconds
+
+OVERALL: PASS
+
+LIMITATIONS
+-----------------------------------------------
+Authorized isolated lab simulation.
+Prevention engine operates in one-shot mode.
+Blocking applies to the specified source IP
+and destination TCP port 8081.
+Ten packet-block events represent two connection
+attempts including TCP retransmissions.
+Continuous production-grade IPS is not verified.
+
+================================================
+END OF E-17 REPORT
+================================================

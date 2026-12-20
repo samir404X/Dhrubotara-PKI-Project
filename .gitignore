@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+runtime/
+.env
+*.pem
+*.key
+*.p12
+*.pfx
+*.sig
+*.signed.pdf
+
+# Allow public evidence certificates/CRLs (private keys remain blocked)
+!evidence/**/*.pem
+evidence/**/*key*.pem
+evidence/**/*.key

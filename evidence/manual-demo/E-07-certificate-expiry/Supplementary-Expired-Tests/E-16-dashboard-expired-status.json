@@ -1,0 +1,19 @@
+{
+  "test": "Expired Certificate Portal API Status",
+  "http_status": 200,
+  "tls_certificate_verification": "enabled",
+  "certificate": {
+    "days_remaining": -11,
+    "expired": true,
+    "expiry_warning": false,
+    "file": "e16-expired-demo.pem",
+    "issuer": "CN=Dhrubotara Issuing CA,OU=Issuing Certificate Authority,O=Dhrubotara Diagnostics Ltd.,C=BD",
+    "not_after": "2026-12-10T00:04:15+00:00",
+    "not_before": "2026-11-10T00:04:15+00:00",
+    "revoked": false,
+    "serial_hex": "1b39d50ecde003779b7def366b8b0baa2e24f1a4",
+    "sha256_fingerprint": "636aa20fbc1323961bfebd185674aae8db515f8dfe589d5abf5cd0b02950cdd9",
+    "subject": "CN=e16-expired-demo.dhrubotara.test,OU=Expiry Test,O=Dhrubotara Diagnostics Ltd.,C=BD"
+  },
+  "result": "PASS"
+}

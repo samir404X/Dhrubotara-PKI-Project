@@ -1,0 +1,10 @@
+EXPIRED CERTIFICATE REJECTION TEST
+Certificate: e16-expired-demo
+Serial: 1b39d50ecde003779b7def366b8b0baa2e24f1a4
+Expired: True
+Revoked: False
+Validation result: False
+Rejection reason: certificate_expired_or_not_yet_valid
+Valid Mohammadpur certificate accepted: True
+Control reason: ok
+OVERALL: PASS

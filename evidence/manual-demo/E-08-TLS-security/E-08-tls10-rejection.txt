@@ -1,0 +1,6 @@
+E-08.1: TLS 1.0 REJECTION TEST
+Target: 127.0.0.1:8443
+Client protocol: TLS 1.0
+RESULT: PASS
+TLS 1.0 HANDSHAKE REJECTED
+[SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1006)

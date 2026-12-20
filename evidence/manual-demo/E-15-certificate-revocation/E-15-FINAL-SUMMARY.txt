@@ -1,0 +1,45 @@
+﻿================================================
+DHRUBOTARA DIAGNOSTICS
+E-15: CERTIFICATE REVOCATION & REJECTION
+================================================
+
+Certificate: e14-manual-grant-demo
+
+Serial:
+45312be9f78f00fddf056ca391580c13791bedd3
+
+Revocation reason: superseded
+
+TEST RESULTS
+-----------------------------------------------
+Certificate revocation: PASS
+CRL regeneration: PASS
+CRL signature verification: PASS
+CRL serial verification: PASS
+Application rejection: PASS
+Dashboard revocation status: PASS
+Issuance audit verification: PASS
+Revocation audit verification: PASS
+
+Application validation:
+False
+
+Rejection reason:
+certificate_revoked
+
+Dashboard:
+HTTP 200
+Revoked: True
+Expired: False
+
+OVERALL: PASS
+
+NOTE:
+The E-14 approval callback was simulated.
+The approved_by issuance-log field is hardcoded
+in the current implementation and is not
+independent proof of real human approval.
+
+================================================
+END OF E-15 REPORT
+================================================

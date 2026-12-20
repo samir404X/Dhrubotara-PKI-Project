@@ -1,0 +1,13 @@
+E-16 EXPIRED DEMO CERTIFICATE CREATION
+Result: PASS
+Certificate: e16-expired-demo
+Serial: 1b39d50ecde003779b7def366b8b0baa2e24f1a4
+Issuer: CN=Dhrubotara Issuing CA,OU=Issuing Certificate Authority,O=Dhrubotara Diagnostics Ltd.,C=BD
+Not Before: 2026-11-10T00:04:15+00:00
+Not After: 2026-12-10T00:04:15+00:00
+Expired: True
+Revoked: False
+Issuing CA signature: VALID
+Private key: ENCRYPTED
+Chain: LEAF + ISSUING CA
+Test-only certificate: YES

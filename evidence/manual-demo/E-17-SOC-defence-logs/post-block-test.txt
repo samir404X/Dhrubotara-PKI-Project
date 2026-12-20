@@ -1,0 +1,14 @@
+=============================================
+DHRUBOTARA LAB SECURITY SIMULATOR
+Authorized isolated lab testing only
+=============================================
+
+[TEST] Normal HTTP Request
+[TARGET] http://192.168.56.10:8081/normal
+[CONNECTION FAILED] <urlopen error timed out>
+
+[TEST] Synthetic Security Marker
+[TARGET] http://192.168.56.10:8081/lab-test-marker
+[CONNECTION FAILED] <urlopen error timed out>
+
+[TEST COMPLETE]

@@ -1,0 +1,50 @@
+﻿================================================
+DHRUBOTARA DIAGNOSTICS
+E-16: SOC ATTACK DETECTION AND LOGGING
+================================================
+
+TEST ENVIRONMENT
+-----------------------------------------------
+Server IP: 192.168.56.10
+Attacker IP: 192.168.56.20
+Interface: enp0s8
+Test Port: TCP 8081
+IDS: Suricata
+
+TEST RESULTS
+-----------------------------------------------
+Suricata service: ACTIVE
+UFW firewall: ACTIVE
+HTTP test service: LISTENING
+Normal HTTP request: HTTP 200
+Synthetic security marker: HTTP 200
+Live attack detection: PASS
+Custom signature verification: PASS
+TXT log collection: PASS
+JSON log collection: PASS
+Evidence transfer: PASS
+
+DETECTION DETAILS
+-----------------------------------------------
+Timestamp: 2026-12-20T00:25:43.541547+0000
+Signature ID: 1000002
+Signature: DHRUBOTARA LAB HTTP SECURITY TEST
+Source IP: 192.168.56.20
+Destination IP: 192.168.56.10
+Destination Port: 8081
+HTTP Method: GET
+Test Marker: /lab-test-marker
+Alert Action: allowed
+
+OVERALL: PASS
+
+NOTE:
+This was an authorized synthetic security test
+inside an isolated virtual lab.
+This test demonstrates IDS detection and logging,
+not automatic attack prevention.
+Automatic blocking will be tested in E-17.
+
+================================================
+END OF E-16 REPORT
+================================================

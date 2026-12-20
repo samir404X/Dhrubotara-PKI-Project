@@ -1,0 +1,7 @@
+﻿{
+    "certificate":  "e14-manual-grant-demo",
+    "event":  "certificate_revoked",
+    "reason":  "superseded",
+    "serial":  "45312be9f78f00fddf056ca391580c13791bedd3",
+    "timestamp_utc":  "2026-12-19T23:41:19.011434+00:00"
+}

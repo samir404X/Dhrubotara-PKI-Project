@@ -1,0 +1,3 @@
+12/20/2026-00:25:41.527943  [**] [1:2034636:2] ET INFO Python SimpleHTTP ServerBanner [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.56.10:8081 -> 192.168.56.20:56024
+12/20/2026-00:25:43.541547  [**] [1:1000002:1] DHRUBOTARA LAB HTTP SECURITY TEST [**] [Classification: (null)] [Priority: 3] {TCP} 192.168.56.20:56040 -> 192.168.56.10:8081
+12/20/2026-00:25:43.542456  [**] [1:2034636:2] ET INFO Python SimpleHTTP ServerBanner [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.56.10:8081 -> 192.168.56.20:56040

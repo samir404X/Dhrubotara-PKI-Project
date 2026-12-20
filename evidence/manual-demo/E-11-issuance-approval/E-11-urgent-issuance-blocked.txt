@@ -1,0 +1,22 @@
+E-11: URGENT CERTIFICATE ISSUANCE BLOCK TEST
+Date: UTC
+
+{
+  "requester": "urgent-manager-demo-no-approval",
+  "http_status": 403,
+  "actual_reason": "dual_approval_required",
+  "expected_reason": "dual_approval_required",
+  "result": "PASS"
+}
+{
+  "requester": "urgent-manager-demo-no-callback",
+  "http_status": 403,
+  "actual_reason": "known_number_callback_required",
+  "expected_reason": "known_number_callback_required",
+  "result": "PASS"
+}
+
+Audit log verification: PASS
+Overall result: PASS
+Note: This endpoint only evaluates approval requests.
+It does not issue certificates.

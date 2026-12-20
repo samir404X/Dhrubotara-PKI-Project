@@ -1,0 +1,27 @@
+E-14: MANUAL CERTIFICATE GRANT
+Timestamp UTC: 2026-12-19T23:31:51.047255+00:00
+Certificate: e14-manual-grant-demo
+Subject: CN=e14-manual-grant-demo.dhrubotara.test,OU=Manual Grant Demo,O=Dhrubotara Diagnostics Ltd.,C=BD
+Issuer: CN=Dhrubotara Issuing CA,OU=Issuing Certificate Authority,O=Dhrubotara Diagnostics Ltd.,C=BD
+Serial: 45312be9f78f00fddf056ca391580c13791bedd3
+SHA256 fingerprint: 42da439c8a9df4d3cf6af33495dac7bec29ed8ddb2e7bfa8b344a25557b532ce
+Valid from: 2026-12-19T23:26:51+00:00
+Valid until: 2027-01-18T23:31:51+00:00
+
+VERIFICATION RESULTS:
+Issuer matches Issuing CA: PASS
+Issuing CA signed leaf certificate: PASS
+Root CA signed Issuing CA: PASS
+Certificate currently valid: PASS
+Client Authentication EKU: PASS
+Private key encrypted: PASS
+Certificate chain contains two certificates: PASS
+Issuance log updated: PASS
+
+APPROVAL LIMITATION:
+Demo approval gate was checked before calling _issue_leaf.
+Callback was simulated, not independently verified.
+_issue_leaf itself does not enforce the approval gate.
+Its approved_by log field is hardcoded.
+
+OVERALL: PASS

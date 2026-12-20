@@ -1,0 +1,31 @@
+﻿================================================
+DHRUBOTARA DIAGNOSTICS - E-13 FINAL REPORT
+================================================
+
+1. Secure Portal Homepage       : PASS
+2. Health Check API             : PASS
+3. Branch Directory             : PASS
+4. Certificate Status API       : PASS
+5. Published CRL Download       : PASS
+6. CRL PEM Parsing              : PASS
+7. CRL Cryptographic Signature  : PASS
+8. CRL Freshness Check          : PASS
+
+Certificate records checked    : 8
+Revoked certificates in CRL     : 2
+
+PATIENT-SPECIFIC FUNCTIONALITY:
+Patient Login                  : NOT IMPLEMENTED / NOT VERIFIED
+Patient Report Viewing         : NOT IMPLEMENTED / NOT VERIFIED
+
+SECURITY NOTE:
+HTTPS requests used curl -k for
+this local endpoint testing.
+Certificate trust validation was
+tested separately.
+
+OVERALL:
+Implemented Secure Portal tests : PASS
+Full Patient Portal              : INCOMPLETE
+
+================================================

@@ -1,0 +1,2 @@
+{"approved_by": ["IT-OFFICER-1", "IT-OFFICER-2"], "certificate": "e14-manual-grant-demo", "eku": ["1.3.6.1.5.5.7.3.2"], "serial": "45312be9f78f00fddf056ca391580c13791bedd3", "subject": "e14-manual-grant-demo.dhrubotara.test", "timestamp_utc": "2026-12-19T23:31:51.044759+00:00"}
+{"certificate": "e14-manual-grant-demo", "event": "certificate_revoked", "reason": "superseded", "serial": "45312be9f78f00fddf056ca391580c13791bedd3", "timestamp_utc": "2026-12-19T23:41:19.011434+00:00"}

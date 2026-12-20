@@ -1,0 +1,6 @@
+TEST: Upload without client certificate
+curl: (56) Recv failure: Connection was aborted
+HTTP_STATUS=000
+curl_exit_code=56
+Server client certificate policy:
+context.verify_mode = ssl.CERT_REQUIRED
